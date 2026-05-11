@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    padding: 30px;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #008080;
+}
+
+/* NAVIGATION */
+.nav-links a {
+    text-decoration: none;
+    margin-left: 15px;
+
+    background: teal;
+    color: white;
+
+    padding: 10px 15px;
+
+    border-radius: 5px;
+}
+
+/* SEARCH BAR */
+.search-box {
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    margin-bottom: 30px;
+}
+
+.search-box input,
+.search-box select {
+    padding: 10px;
+
+    margin-right: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+
+    background: teal;
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+/* OPPORTUNITY CARDS */
+.card {
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    color: teal;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+.badge {
+    display: inline-block;
+
+    background: teal;
+    color: white;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+}
+
+/* FORMS */
+.form-container {
+    background: white;
+
+    max-width: 500px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-container h1 {
+    margin-bottom: 20px;
+    color: teal;
+}
+
+.form-container input,
+.form-container textarea,
+.form-container select {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+}
+
+.form-container button {
+    width: 100%;
+
+    padding: 12px;
+
+    background: teal;
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}

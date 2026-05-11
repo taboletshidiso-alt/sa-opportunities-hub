@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>index.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+</head>
+<body>
+    <h1>Hello Tshidiso</h1>
+    <p>This is my first web page</p>
+</body>
+</html><h1>Title</h1>
+<p>Paragraph</p>
+<a href="#">Link</a>
+<form>
+    <input type="text" placeholder="Enter name">
+    <button type="submit">Submit</button>
+</form>
+<style>
+    body {
+        background-color: #f5f5f5;
+        font-family: Arial;
+    }
+
+    h1 {
+        color: blue;
+    }
+</style>
+python --version
+venv\Scripts\activate
+pip install flask
+pip show flask
+app.py
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Flask is working!"
+
+if __name__ == "__main__":
+    app.run(debug=True)

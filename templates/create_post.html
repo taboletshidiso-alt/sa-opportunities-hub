@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Create Opportunity</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+<body>
+
+    <div class="form-container">
+
+        <h1>Create Opportunity</h1>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="title"
+                placeholder="Opportunity Title"
+                required
+            >
+
+            <input
+                type="text"
+                name="company"
+                placeholder="Company Name"
+                required
+            >
+
+            <textarea
+                name="description"
+                placeholder="Description"
+                required
+            ></textarea>
+
+            <input
+                type="date"
+                name="deadline"
+                required
+            >
+
+            <select name="category">
+
+                <option value="Bursary">
+                    Bursary
+                </option>
+
+                <option value="Learnership">
+                    Learnership
+                </option>
+
+                <option value="Internship">
+                    Internship
+                </option>
+
+                <option value="Job">
+                    Job
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Create Post
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

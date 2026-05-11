@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>SA Opportunities</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+<body>
+
+    <div class="header">
+
+        <h1>
+            SA Opportunities Hub
+        </h1>
+
+        <div class="nav-links">
+
+            <a href="/register">
+                Register
+            </a>
+
+            <a href="/login">
+                Login
+            </a>
+
+            <a href="/create-post">
+                Create Post
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="search-box">
+
+        <form method="GET">
+
+            <input
+                type="text"
+                name="search"
+                placeholder="Search opportunities..."
+                value="{{ search }}"
+            >
+
+            <select name="category">
+
+                <option value="">
+                    All Categories
+                </option>
+
+                <option value="Bursary">
+                    Bursary
+                </option>
+
+                <option value="Learnership">
+                    Learnership
+                </option>
+
+                <option value="Internship">
+                    Internship
+                </option>
+
+                <option value="Job">
+                    Job
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Search
+            </button>
+
+        </form>
+
+    </div>
+
+    {% for opportunity in opportunities %}
+
+        <div class="card">
+
+            <div class="badge">
+                {{ opportunity["category"] }}
+            </div>
+
+            <h2>
+                {{ opportunity["title"] }}
+            </h2>
+
+            <p>
+                <strong>Company:</strong>
+                {{ opportunity["company"] }}
+            </p>
+
+            <p>
+                {{ opportunity["description"] }}
+            </p>
+
+            <p>
+                <strong>Deadline:</strong>
+                {{ opportunity["deadline"] }}
+            </p>
+
+        </div>
+
+    {% endfor %}
+
+</body>
+</html>
+
