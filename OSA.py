@@ -1,8 +1,32 @@
 
 from flask import Flask, render_template, request, redirect, session
 import sqlite3
+def init_db():
+    conn = sqlite3.connect("database.db")
+    cursor = conn.cursor()
+
+    cursor.execute("""
+    CREATE TABLE IF NOT EXISTS users (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        username TEXT NOT NULL,
+        password TEXT NOT NULL
+    )
+    """)
+
+    cursor.execute("""
+    CREATE TABLE IF NOT EXISTS opportunities (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        title TEXT NOT NULL,
+        description TEXT NOT NULL,
+        category TEXT NOT NULL
+    )
+    """)
+
+    conn.commit()
+    conn.close()
 
 app = Flask(__name__)
+init_db()
 
 app.secret_key = "super_secret_key"
 
